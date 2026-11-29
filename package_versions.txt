@@ -234,7 +234,7 @@ more-itertools          10.8.0            python
 more-itertools          11.2.1            python                       
 mpdecimal               4.0.1-r0          apk                          
 mpg123-libs             1.33.5-r0         apk                          
-msgspec                 0.22.0            python                       
+msgspec                 0.23.0            python                       
 multidict               7.2.1             python                       
 musl                    1.2.6-r3          apk                          
 musl-obstack            1.2.3-r2          apk                          
@@ -307,7 +307,7 @@ semver                  3.2.0             python
 serd-libs               0.32.8-r0         apk                          
 setuptools              84.2.1            python                       
 shaderc                 2026.1-r0         apk                          
-shadow                  4.18.0-r1         apk                          
+shadow                  4.20.4-r0         apk                          
 signal-hook             0.3.18            rust-crate                   
 signal-hook-registry    1.4.5             rust-crate                   
 simd_helpers            0.1.0             rust-crate                   
