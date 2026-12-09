@@ -117,7 +117,7 @@ getrandom               0.3.3             rust-crate
 giflib                  5.2.2-r2          apk                          
 glib                    2.88.4-r0         apk                          
 glslang-libs            1.4.341.0-r0      apk                          
-google-auth             2.63.3            python                       
+google-auth             2.63.4            python                       
 graphite2               1.3.14-r6         apk                          
 gui                     UNKNOWN           binary                       
 gui-32                  UNKNOWN           binary                       
@@ -303,7 +303,7 @@ requests                2.34.2            python
 rustix                  1.0.7             rust-crate                   
 scan_fmt                0.2.6             rust-crate                   
 scanelf                 1.3.9-r1          apk                          
-semver                  3.2.0             python                       
+semver                  3.2.1             python                       
 serd-libs               0.32.8-r0         apk                          
 setuptools              84.2.1            python                       
 shaderc                 2026.1-r0         apk                          
@@ -316,8 +316,8 @@ sord-libs               0.16.22-r0        apk
 soxr                    0.1.3-r7          apk                          
 speexdsp                1.2.1-r2          apk                          
 spirv-tools             1.4.341.0-r0      apk                          
-sqlite                  3.53.4-r0         apk                          
-sqlite-libs             3.53.4-r0         apk                          
+sqlite                  3.54.1-r0         apk                          
+sqlite-libs             3.54.1-r0         apk                          
 sratom                  0.6.20-r0         apk                          
 ssl_client              1.37.0-r32        apk                          
 stable_deref_trait      1.2.0             rust-crate                   
@@ -355,7 +355,7 @@ wyz                     0.5.1             rust-crate
 x264-libs               0.164.3108-r1     apk                          
 x265-libs               4.1-r0            apk                          
 xvidcore                1.3.7-r2          apk                          
-xz-libs                 5.8.4-r0          apk                          
+xz-libs                 5.8.5-r0          apk                          
 y4m                     0.8.0             rust-crate                   
 yarl                    1.25.1            python                       
 zerocopy                0.8.25            rust-crate                   
