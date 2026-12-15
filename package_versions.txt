@@ -117,7 +117,7 @@ getrandom               0.3.3             rust-crate
 giflib                  5.2.2-r2          apk                          
 glib                    2.88.4-r0         apk                          
 glslang-libs            1.4.341.0-r0      apk                          
-google-auth             2.63.5            python                       
+google-auth             2.63.6            python                       
 graphite2               1.3.14-r6         apk                          
 gui                     UNKNOWN           binary                       
 gui-32                  UNKNOWN           binary                       
@@ -339,7 +339,7 @@ typing-inspection       0.4.5             python
 tzdata                  2026f-r0          apk                          
 unicode-ident           1.0.18            rust-crate                   
 unicode-width           0.2.1             rust-crate                   
-urllib3                 2.8.0             python                       
+urllib3                 2.8.1             python                       
 utf8parse               0.2.2             rust-crate                   
 utmps-libs              0.1.3.3-r0        apk                          
 v4l-utils-libs          1.32.0-r1         apk                          
