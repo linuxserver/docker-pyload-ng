@@ -273,7 +273,7 @@ propcache               0.5.4             python
 pyasn1                  0.6.5             python                       
 pyasn1-modules          0.4.2             python                       
 pyc                     3.14.11-r0        apk                          
-pycparser               3.12              python                       
+pycparser               3.13              python                       
 pycurl                  7.49.1            python                       
 pydantic                2.14.4            python                       
 pydantic-core           2.50.5            python                       
